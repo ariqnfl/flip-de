@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    container_name: fastapi_pokeapi
+    ports:
+      - "8000:8000"
+    volumes:
+      # Map the current directory to /app so data.db persists on the host machine
+      - ./:/app
